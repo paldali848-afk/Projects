@@ -2,7 +2,7 @@
  A Passinate web Developer focused on building functinal , user- centric  web application and Portals.
  -----
  ### Teachnicals Skills
- * ** Languages& Backendsn : ** Php (core PHP) , SQL, Mysql
+ * ** Languages& Backendsn : ** Php (core PHP) , SQL, Mysql,python3
  * ** Frontend Ecosystem :** HTML, CSS3, Javascript
  * ** Currently Learnig :** React.js, Modern frontend Libraries
 ---
